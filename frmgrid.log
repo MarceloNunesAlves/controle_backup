@@ -1,0 +1,5 @@
+Line 15: Class MSDBGrid.DBGrid of control DBGrid1 was not a loaded control class.
+Line 24: Class SHDocVwCtl.WebBrowser of control WebBrowser1 was not a loaded control class.
+Line 49: Class Crystal.CrystalReport of control rptb was not a loaded control class.
+Line 111: Class MSMask.MaskEdBox of control txtf was not a loaded control class.
+Line 125: Class MSMask.MaskEdBox of control txti was not a loaded control class.
